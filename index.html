@@ -859,7 +859,7 @@
     // mark
     ctx.font = `600 ${W * 0.026}px Futura, "Avenir Next", sans-serif`;
     ctx.fillStyle = inkSoft; ctx.textAlign = 'right';
-    ctx.fillText('cairn.app', W - W * 0.05, H - W * 0.045);
+    ctx.fillText('made with Cairn', W - W * 0.05, H - W * 0.045);
     ctx.textAlign = 'center';
   }
   ['cardPark', 'cardFormat', 'cardTheme'].forEach(id => document.getElementById(id).addEventListener('change', renderCard));
@@ -911,7 +911,7 @@
     // mark
     ctx.font = '600 46px Futura, "Avenir Next", sans-serif';
     ctx.fillStyle = 'rgba(234,227,210,0.4)';
-    ctx.fillText('made with cairn.app', W / 2, H - 120);
+    ctx.fillText('made with Cairn', W / 2, H - 120);
     const a = document.createElement('a');
     a.download = 'cairn-poster.png';
     a.href = cv.toDataURL('image/png');
